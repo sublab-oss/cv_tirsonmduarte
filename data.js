@@ -60,7 +60,7 @@ window.PROFILE = {
     },
     {
       "title": "Universidad Autónoma de Occidente | Docente de posgrado",
-      "meta": "2023 – Actualidad",
+      "meta": "2023 – 2026",
       "detail": "Especialización en Derechos Humanos y Territorios: Prácticas sociojurídicas de los derechos humanos (modalidades blended y virtual)."
     },
     {
@@ -87,7 +87,7 @@ window.PROFILE = {
     },
     {
       "title": "Universidad Icesi | Auxiliar de investigación",
-      "meta": "2021 – Actualidad",
+      "meta": "2021 – 2022",
       "detail": "• Proyecto: Estudio de las decisiones judiciales en Colombia. Apoyo a investigadores del CIES y labores de edición y corrección de productos."
     },
     {
@@ -215,7 +215,7 @@ window.PROFILE = {
     {
       "title": "Estudio de las decisiones judiciales en Colombia",
       "meta": "",
-      "detail": "Rol: Auxiliar de investigación. Periodo: 2021 – Actualidad. Universidad Icesi."
+      "detail": "Rol: Auxiliar de investigación. Periodo: 2021 – 2022. Universidad Icesi."
     },
     {
       "title": "La legitimidad institucional en Colombia: análisis al involucramiento del poder judicial en fenómenos de corrupción a gran escala",
